@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>To‑Do List (Local Storage)</title>
+<link rel="stylesheet" href="style.css">   
+</head>
+<body>
+    <div class="wrap" role="application" aria-label="To-do list with local storage">
+        <h1>To‑Do List</h1>
+
+        <div class="input-row">
+            <input class="new-todo" id="todoInput" placeholder="Add a new task and press Add or Enter" aria-label="New todo" />
+            <button id="addBtn">Add</button>
+        </div>
+
+        <div class="controls" aria-hidden="false">
+            <div class="filters" role="tablist" aria-label="Filter todos">
+                <button class="filter-btn active" data-filter="all" role="tab">All</button>
+                <button class="filter-btn" data-filter="active" role="tab">Active</button>
+                <button class="filter-btn" data-filter="completed" role="tab">Completed</button>
+            </div>
+            <div class="count" id="count">0 items</div>
+            <div style="margin-left:auto;display:flex;gap:8px">
+                <button class="small" id="clearCompleted">Clear completed</button>
+                <button class="small" id="clearAll">Clear all</button>
+            </div>
+        </div>
+
+        <ul class="todo-list" id="todoList" aria-live="polite"></ul>
+
+        <div id="empty" class="empty" hidden>No tasks yet. Add something to get started.</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
